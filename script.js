@@ -16,24 +16,15 @@ async function checkWeather(city) {
         return;
     }
 
-    document.querySelector(".card h2").innerHTML = data.name;
+    document.querySelector(".city").innerHTML = data.name+", "+data.sys.country;
     document.querySelector(".description").innerHTML = data.weather[0].description;
-      
-    const now = new Date();
-    const hours = now.getHours();
-    const mins = now.getMinutes();
-    const day = now.getDay() ;
-    const month = now.getDate();
-    const year = now.getFullYear();
 
-    document.querySelector(".card h1").innerHTML = hours+":"+mins;
-    document.querySelector(".big-temp").innerHTML = data.main.temp + "°C";
-    document.querySelector(".card p").innerHTML = day+"/"+month +"/"+year ;
+    document.querySelector(".big-temp").innerHTML =Math.round(data.main.temp) + "°C";
     
-    const items = document.querySelectorAll(".item");
+    const items = document.querySelectorAll(".info");
    
-    items[2].querySelectorAll("span")[1].innerHTML = data.main.humidity + "%";
-    items[3].querySelectorAll("span")[1].innerHTML = data.wind.speed + " km/h";
+    items[1].querySelectorAll("div")[2].innerHTML = data.main.humidity + "%";
+    items[3].querySelectorAll("div")[2].innerHTML = data.wind.speed + " km/h";
     
 
     function convertTime(unixTime) {
@@ -62,8 +53,13 @@ async function checkWeather(city) {
     return hours + ":" + minutes + " " + ampm;
 }
 
-items[0].querySelectorAll("span")[1].innerHTML = convertTime(data.sys.sunrise);
-items[1].querySelectorAll("span")[1].innerHTML = convertTime(data.sys.sunset);
+items[0].querySelectorAll("div")[2].innerHTML = convertTime(data.sys.sunrise);
+items[2].querySelectorAll("div")[2].innerHTML = convertTime(data.sys.sunset);
+
+document.querySelector(".time").innerHTML = convertTime(data.dt);
+
+const date = new Date(data.dt * 1000);
+document.querySelector(".card p").innerHTML = date.toDateString();
 
 
    

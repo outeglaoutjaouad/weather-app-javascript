@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="style.css">
 
 </head>
+<body >
+
 
     <div class="toggle-container">
         <div class="toggle-btn" id="darkToggle">
@@ -23,36 +25,74 @@
 
     
     <div class="grid">
-
-       
         <div class="card">
-            <h2>Athens</h2>
-            <h1>09:03</h1>
-            <p>Thursday, 31 oct</p>
+            <div class="country-box">
+                 <h1 class="city">Athens, XK</h1>
+                <h2 class="time">09:03</h2>
+                <p class="date">Thursday, 31 oct</p>
+            </div>
         </div>
 
        
         <div class="card" >
-            <img src="images/amcharts_weather_icons/animated/rainy-2.svg" class="weather-icon">
-            <h2 class="big-temp">24°C</h2>
-            <h3 style="text-align:center; margin-top:10px;">Sunny</h3>
-            <p class="description">few clouds</p>
-
-            <div class="item"><span>Sunrise</span><span>06:37 AM</span></div>
-            <div class="item"><span>Sunset</span><span>20:37 PM</span></div>
-            <div class="item"><span>Humidity</span><span>41%</span></div>
-            <div class="item"><span>Wind Speed</span><span>2km/h</span></div>
-
+            <div class="block">
+                <div class="weather">
+                    <img src="images/amcharts_weather_icons/animated/rainy-2.svg" class="weather-icon">
+                   <h2 class="big-temp">24°C</h2>
+                   <h3 style="text-align:center; margin-top:10px;">Sunny</h3>
+                   <p class="description">few clouds</p>
+                </div>
+                <div class="info">
+                    <div><img src="images/icons8-sunrise-24 (1).png" ></div>
+                    <div>Sunrise </div>
+                    <div>06:37 AM</div>
+                </div>
+              
+                <div class="info">
+                   <div> <img src="images/icons8-humidity-30.png" ></div>
+                    <div>Humidity</div>
+                    <div>41%</div>
+                </div>
+               <div class="info">
+                    <div><img src="images/icons8-sunset-24 (2).png" ></div>
+                    <div>Sunset</div>
+                    <div>20:37 PM</div>
+                </div>
+               <div class="info">
+                    <div><img src="images/icons8-wind-30.png" ></div>
+                    <div>Wind Speed</div>
+                    <div>2km/h</div></div>
+            </div>
         </div>
 
         <div class="card">
             <div class="title">5 Days Forecast:</div>
 
-            <div class="item"><span>20°C ☁️</span><span>Friday, 1 Sep</span></div>
-            <div class="item"><span>22°C 🌤️</span><span>Saturday, 2 Sep</span></div>
-            <div class="item"><span>27°C ☀️</span><span>Sunday, 3 Sep</span></div>
-            <div class="item"><span>18°C 🌧️</span><span>Monday, 4 Sep</span></div>
-            <div class="item"><span>16°C 🌥️</span><span>Tuesday, 5 Sep</span></div>
+            <div class="item">
+                <span><img src="images/amcharts_weather_icons/animated/rainy-2.svg" width="40px"  ></span>
+                <span >20°C </span>
+                <span>Friday, 1 Sep</span>
+            </div>
+            <div class="item">
+                <span><img src="images/amcharts_weather_icons/animated/cloudy-day-3.svg" width="40px"  ></span>
+                <span>22°C </span>
+                <span>Saturday, 2 Sep</span>
+            </div>
+            <div class="item"> 
+                <span><img src="images/amcharts_weather_icons/animated/day.svg" width="40px"  ></span>
+                <span>27°C </span>
+                <span>Sunday, 3 Sep</span>
+            </div>
+            <div class="item"> 
+                <span><img src="images/amcharts_weather_icons/animated/rainy-2.svg" width="40px"  ></span>
+                <span>18°C</span>
+                </span><span>Monday, 4 Sep</span>
+            </div>
+            <div class="item"> 
+                <span><img src="images/amcharts_weather_icons/animated/rainy-5.svg" width="40px"  ></span>
+                <span>16°C</span>
+                <span>Tuesday, 5 Sep</span>
+            </div>
         </div>
 
     
@@ -64,6 +104,7 @@
                     <p>12:00</p>
                     <img src="images/amcharts_weather_icons/animated/day.svg" width="40">
                     <p>26°C</p>
+                    <img src="images/icons8-wind-turbine-50.png" width="20">
                     <p>3km/h</p>
                 </div>
 
@@ -71,6 +112,7 @@
                     <p>15:00</p>
                     <img src="images//amcharts_weather_icons/animated/cloudy-day-1.svg" width="40">
                     <p>27°C</p>
+                    <img src="images/icons8-wind-turbine-50.png" width="20">
                     <p>2km/h</p>
                 </div>
 
@@ -78,6 +120,7 @@
                     <p>18:00</p>
                     <img src="images/amcharts_weather_icons/animated/rainy-5.svg" width="40">
                     <p>27°C</p>
+                    <img src="images/icons8-wind-turbine-50.png" width="20">
                     <p>3km/h</p>
                 </div>
 
@@ -85,13 +128,15 @@
                     <p>21:00</p>
                     <img src="images/amcharts_weather_icons/animated/cloudy-night-3.svg" width="40">
                     <p>25°C</p>
+                    <img src="images/icons8-wind-turbine-50.png" width="20">
                     <p>3km/h</p>
                 </div>
 
                 <div class="hour-box">
                     <p>00:00</p>
-                    <img src="images/amcharts_weather_icons/animated/snowy-1.svg" width="40">
-                    <p>22°C</p>
+                    <img src="images/amcharts_weather_icons/animated/thunder.svg" width="40">
+                    <p>17°C</p>
+                    <img src="images/icons8-wind-turbine-50.png" width="20">
                     <p>3km/h</p>
                 </div>
             </div>
